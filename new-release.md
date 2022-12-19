@@ -1,11 +1,10 @@
 # Updating version
 
-Change the OLD_VERSION in NEW_VERSION inside:
-* configure.ac
-* update the copyright year inside larte-pcap-analyzer.cpp
+* run ./update_version.sh
+* update the copyright year inside large-pcap-analyzer.cpp
 * update the CHANGELOG file
-Then run 'autogen.sh'
-
+* run 'autogen.sh'
+* in github: hit the "draft new release" button and release a git tag + github release
 
 # Ubuntu snap release process:
 
