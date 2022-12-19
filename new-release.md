@@ -13,8 +13,8 @@ The simpler release process uses Snapcraft/Github integration and requires:
 1) create a new release tarball in Github so that the URL:
      https://github.com/f18m/large-pcap-analyzer/archive/NEW_VERSION.tar.gz
    becomes available
-2) log into Snapcraft at https://build.snapcraft.io/user/f18m/large-pcap-analyzer
-   and hit the "Build manually now" button.
+2) log into Snapcraft at https://snapcraft.io/large-pcap-analyzer/listing
+   go to "Builds" and hit the "Trigger new build" button.
 
 # COPR release process:
 
