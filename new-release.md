@@ -1,3 +1,12 @@
+# Updating version
+
+Change the OLD_VERSION in NEW_VERSION inside:
+* configure.ac
+* update the copyright year inside larte-pcap-analyzer.cpp
+* update the CHANGELOG file
+Then run 'autogen.sh'
+
+
 # Ubuntu snap release process:
 
 The simpler release process uses Snapcraft/Github integration and requires:
