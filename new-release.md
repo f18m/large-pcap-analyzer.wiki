@@ -18,4 +18,4 @@ The simpler release process uses Snapcraft/Github integration and requires:
 # COPR release process:
 
 1) log into https://copr.fedorainfracloud.org/coprs/f18m/large-pcap-analyzer/builds/
-2) hit the new 
+2) hit the "Rebuild" button netxt to the "large-pcap-analyzer" Package
