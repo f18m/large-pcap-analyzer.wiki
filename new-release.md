@@ -14,6 +14,7 @@ The simpler release process uses Snapcraft/Github integration and requires:
    becomes available
 2) log into Snapcraft at https://snapcraft.io/large-pcap-analyzer/listing
    go to "Builds" and hit the "Trigger new build" button.
+3) once the builds are done, go to the "Releases" page and drag-drop the <NEW-VERSION> row from the "Revisions available to release" to the "Releases available to install"
 
 # COPR release process:
 
